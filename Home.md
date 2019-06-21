@@ -38,6 +38,6 @@
 ### Added/Adicionado
 - O aplicativo foi atualizado para uma nova versão que deixa o Android 7.0 obsoleta e da passo à versão 8.0.
 
-## [2.0.0] - 2019-06-22
+## [3.0.0] - 2019-06-22
 ### Added/Adicionando
 - O aplicativo deixa de utilizar login e senha para ser automaticamente vinculado com contas de Google ou Facebook.
