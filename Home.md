@@ -1,3 +1,4 @@
+A documentação está baseada nos [Princípios fundamentais do Changelog](https://keepachangelog.com/pt-BR/1.0.0/#how); o mesmo segue os padrões do [Versionamento Semântico](https://semver.org/lang/pt-BR/)
 # Software de Gerenciador de Tarefas.
 ## [0.1.0] - 2018-06-18
 ### Added/Adicionado
